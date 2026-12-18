@@ -1,0 +1,3 @@
+# Releases
+
+Binary releases only.
